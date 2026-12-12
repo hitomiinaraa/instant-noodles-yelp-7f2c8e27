@@ -9,3 +9,4 @@ const entry =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
+// the packet keeps its own ledger of small hours
